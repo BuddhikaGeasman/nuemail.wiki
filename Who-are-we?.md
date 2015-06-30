@@ -1,0 +1,3 @@
+# Who are we?
+
+We are bunch of college grads, having fun on developing. We could have gone for a bar, have a throw down, but being an IT student we are highly privilege on social awkwardness. Since one of us got hired to work on HTML emails and designs, came up with an idea to create a software that company does not want to acquire a Web developer to do the bidding of HTML emails. Not that she despite Web Developers. To provide opportunity for anyone who lack knowledge on  HTML emails or HTML able to build a HTMl email easily. So we are developing the software until we come to our senses. So we will see you soon.
